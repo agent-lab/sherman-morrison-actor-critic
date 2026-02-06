@@ -1,4 +1,4 @@
-# Rank-1 Approximation of Inverse Fisher for Natural Policy Gradients in Deep Reinforcement Learning 
+# Sherman-Morrison Actor Critic
 Code base for paper "Rank-1 Approximation of Inverse Fisher for Natural Policy Gradients in Deep Reinforcement Learning"
 
 ## Instructions
@@ -62,4 +62,5 @@ To cite this repository in publications:
 
 ## License
 This project is licensed under the MIT License.
+
 
