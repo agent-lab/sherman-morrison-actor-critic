@@ -1,0 +1,17 @@
+services:
+  run_smac:
+    image: smac
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ..:/smac
+    environment:
+      - WANDB_API_KEY
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

@@ -1,0 +1,30 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.ipynb_checkpoints/
+
+# Docker
+docker/docker-compose.yml
+docker/Dockerfile
+docker/.env
+.dockerignore
+
+# Results
+results/
+wandb/
+*.log
+
+# IDE
+.vscode/
+.idea/
